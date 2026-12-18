@@ -10,3 +10,13 @@ Download and run the solution via Visual Studio.
 1. Set up the number of players, give them names, and get playing.
 2. Using the console you'll select a given user and select the action they are wanting to take.
 3. Have fun and enjoy!
+
+## Running tests
+
+Run the xUnit test suite from the repository root with:
+
+```shell
+dotnet test
+```
+
+Add more tests to the `MonopolyCSharp.Tests` project and reference the application project for the code under test.
