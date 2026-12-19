@@ -18,5 +18,3 @@ Run the xUnit test suite from the repository root with:
 ```shell
 dotnet test
 ```
-
-Add more tests to the `MonopolyCSharp.Tests` project and reference the application project for the code under test.
